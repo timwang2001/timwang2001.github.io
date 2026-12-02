@@ -24,6 +24,7 @@ baidu_site_verification  :  # get baidu_site_verification from https://ziyuan.ba
 author:
   name             : "Taorui Wang"
   initials         : "TW"
+  avatar           : "/images/taorui-wang.jpg"
   bio              : "Ph.D. Candidate · Human-Centric AI"
   location         : "Shenzhen / Dongguan, China"
   employer         : "HIT (Shenzhen) · Great Bay University"

@@ -85,6 +85,12 @@
 
 $scroll_offset: 2em;
 
+/* Keep section headings below the sticky masthead when following section links. */
+.anchor {
+  position: relative;
+  top: -3.5rem;
+}
+
 h1:before,
 .anchor:before {
   display: block;
