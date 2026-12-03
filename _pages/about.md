@@ -32,11 +32,11 @@ I received my B.Sc. degree in Cyberspace Security from Harbin Institute of Techn
 
 - **[GMoT: Gated Motion-Aware Tokenization for Fine-Grained Micro-Gesture Video Reasoning with Multimodal LLMs](https://arxiv.org/abs/2607.16322)**  
   **Taorui Wang**, Wei Xia, Hui Ma, Zijia Song, Jiayu Zhang, Zeheng Wang, Yong Xu, Zitong Yu  
-  *ACM Multimedia*, 2026. [DOI](https://doi.org/10.1145/3767308.3835254) · [Code](https://github.com/timwang2001/GMoT)
+  *ACM Multimedia*, 2026. [Project page](https://timwang2001.github.io/GMoT/) · [DOI](https://doi.org/10.1145/3767308.3835254) · [Code](https://github.com/timwang2001/GMoT)
 
 - **[Micro-gesture Recognition: A Comprehensive Survey of Datasets, Methods, and Challenges](https://doi.org/10.1007/s11633-025-1629-x)**  
   **Taorui Wang**<sup>†</sup>, Xun Lin<sup>†</sup>, Yong Xu, Qilang Ye, Dan Guo, Sergio Escalera, Ghada Khoriba, Zitong Yu  
-  *Machine Intelligence Research*, 23(2), 308–330, 2026. [Project](https://github.com/timwang2001/Awesome_Micro_Gesture)
+  *Machine Intelligence Research*, 23(2), 308–330, 2026. [Project page](https://timwang2001.github.io/Awesome_Micro_Gesture/) · [GitHub](https://github.com/timwang2001/Awesome_Micro_Gesture)
 
 - **[TC-GS: Tri-plane based Compression for 3D Gaussian Splatting](https://doi.org/10.1109/ICME59968.2025.11209880)**  
   **Taorui Wang**, Zitong Yu, Yong Xu  
@@ -54,8 +54,8 @@ For the most up-to-date list, please see my [Google Scholar profile](https://sch
 
 # 💻 Projects
 
-- **[GMoT](https://github.com/timwang2001/GMoT):** Official implementation of Gated Motion-Aware Tokenization for micro-gesture video reasoning.
-- **[Awesome Micro-Gesture](https://github.com/timwang2001/Awesome_Micro_Gesture):** A continuously updated collection of datasets, methods, and resources for micro-gesture research.
+- **[GMoT](https://timwang2001.github.io/GMoT/):** Gated Motion-Aware Tokenization for micro-gesture video reasoning. [Code](https://github.com/timwang2001/GMoT)
+- **[Awesome Micro-Gesture](https://timwang2001.github.io/Awesome_Micro_Gesture/):** A continuously updated collection of datasets, methods, and resources for micro-gesture research. [GitHub](https://github.com/timwang2001/Awesome_Micro_Gesture)
 - **[TC-GS](https://github.com/timwang2001/TC-GS):** Official implementation of tri-plane based compression for 3D Gaussian Splatting.
 
 <span class="anchor" id="education"></span>
